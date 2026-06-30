@@ -1,5 +1,7 @@
 # AI Learning System
 
+![ss](ss.jpeg)
+
 A self-hosted, personalized AI learning platform powered by local LLMs, knowledge graphs, and retrieval-augmented generation (RAG). Every lesson is dynamically generated and uniquely tailored to the learner's progress, making each session context-aware and non-repetitive.
 
 This project is a reference implementation of the architecture described in the blog post:
