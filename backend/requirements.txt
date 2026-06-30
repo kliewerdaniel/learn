@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+sqlalchemy
+psycopg2-binary
+chromadb
+sentence-transformers
+networkx
+python-multipart
+python-dotenv
+requests
